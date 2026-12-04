@@ -23,13 +23,14 @@ cd software-lms-mahasiswa
 
 
 ### 2. Konfigurasi Database
-1. Buka *XAMPP Control Panel, lalu klik **Start* pada *Apache* dan *MySQL*.
+1. Buka **XAMPP** Control Panel, lalu klik **Start** pada *Apache* dan *MySQL*.
 2. Buka browser dan akses http://localhost/phpmyadmin.
-3. Klik *New* di panel kiri, buat database baru dengan nama *db_absensi*.
-4. Klik tab *Import, pilih file database/db_absensi.sql *(sesuaikan dengan lokasi file .sql di folder proyek), lalu klik *Import / Go*.
+3. Klik **New** di panel kiri, buat database baru dengan nama **db_absensi**.
+4. Klik tab **Import**, pilih file database/db_absensi.sql **(sesuaikan dengan lokasi file .sql di folder proyek)**, lalu klik **Import / Go**.
 
 ### 3. Pengaturan Koneksi Database
 Pastikan konfigurasi koneksi database pada file koneksi PHP (koneksi.php) sesuai dengan pengaturan XAMPP lokal:
+
 php
 $host = "localhost";
 $user = "root";
@@ -45,16 +46,17 @@ http://localhost/software-lms-mahasiswa
 - *Sebelum mulai ngoding:* Jalankan git pull origin main untuk mengambil pembaruan terbaru.
 - *Setelah selesai ngoding:* Jalankan perintah berikut secara berurutan:
 
-bash git add .
 
+```bash
+
+git add .
 
 git commit -m "Deskripsi singkat perubahan"
-  
 
 git push origin main
   
+```
 
 
 
-
-- *Jika mengubah struktur tabel database:* Wajib melakukan *Export* ulang ke file db_absensi.sql sebelum melakukan git push.
+- **Jika mengubah struktur tabel database:** Wajib melakukan *Export* ulang ke file db_absensi.sql sebelum melakukan git push.
