@@ -18,8 +18,8 @@ Aplikasi web berbasis PHP dan MySQL untuk mengelola data mahasiswa, jadwal perku
 ### 1. Clone Repositori
 Buka terminal / Git Bash di dalam folder C:\xampp\htdocs\, lalu jalankan:
 bash
-git clone https://github.com/majidtgit/absensi-mahasiswa.git
-cd absensi-mahasiswa
+git clone https://github.com/shuji-nakane/software-lms-mahasiswa.git
+cd software-lms-mahasiswa
 
 
 ### 2. Konfigurasi Database
@@ -39,7 +39,7 @@ $db   = "db_absensi";
 
 ### 4. Jalankan Aplikasi
 Buka browser dan akses alamat:
-http://localhost/absensi-mahasiswa
+http://localhost/software-lms-mahasiswa
 
 ## Alur Kolaborasi Git (Untuk Tim)
 - *Sebelum mulai ngoding:* Jalankan git pull origin main untuk mengambil pembaruan terbaru.
