@@ -44,9 +44,17 @@ http://localhost/software-lms-mahasiswa
 ## Alur Kolaborasi Git (Untuk Tim)
 - *Sebelum mulai ngoding:* Jalankan git pull origin main untuk mengambil pembaruan terbaru.
 - *Setelah selesai ngoding:* Jalankan perintah berikut secara berurutan:
-  bash
-  git add .
-  git commit -m "Deskripsi singkat perubahan"
-  git push origin main
+
+bash git add .
+
+
+git commit -m "Deskripsi singkat perubahan"
   
+
+git push origin main
+  
+
+
+
+
 - *Jika mengubah struktur tabel database:* Wajib melakukan *Export* ulang ke file db_absensi.sql sebelum melakukan git push.
